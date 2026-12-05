@@ -133,7 +133,7 @@ memory for it.
 - onnx-asr 0.12.0 on PyPI loads a named model from the Hub root of a
   repository, or a model from a local path. A load by the three-segment name `OpenVoiceOS/onnx-asr-community-whisper/<subfolder>` needs
   [TigreGotico/onnx-asr#27](https://github.com/TigreGotico/onnx-asr/pull/27),
-  which is open and not released. The script uses `snapshot_download` with an
+  which is merged in the fork but not released on PyPI. The script uses `snapshot_download` with an
   `allow_patterns` filter, which works on the released package.
 - The mirrors are fp32 exports made with `optimum.exporters.onnx`. No
   quantised variant is published.
