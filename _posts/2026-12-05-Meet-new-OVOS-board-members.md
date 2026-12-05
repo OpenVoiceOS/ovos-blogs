@@ -4,7 +4,7 @@ excerpt: "Vox interviews new OpenVoiceOS board members Flávio De Melo and Timon
 coverImage: "/assets/blog/Meet-new-OVOS-board-members/cover.jpeg"
 date: "2026-12-05T00:00:00.000Z"
 author:
-  name: "OpenVoiceOS team, VOX AI interviewer"
+  name: "[Flavio De Melo](https://github.com/femelo) and [Timon van Hasselt](https://github.com/timonvanhasselt), VOX AI interviewer"
   picture: "https://github.com/OpenVoiceOS.png"
 ogImage:
   url: "/assets/blog/Meet-new-OVOS-board-members/cover.jpeg"
@@ -38,7 +38,7 @@ The future is in assistance that is both useful and interacts like a friend.
 Timon:
 I totally agree. Maybe to add, my ideal assistant is proactive at exactly the right moments. Although my smart home is currently mostly a "project in the attic," I envision a future where a voice assistant is fully integrated into our living room. It would be invisibly present — ambient intelligence — and even the 'director of interior design' here at home is now on board with that idea. ;)
 
-On a practical level, a smart door lock seems like a great addition, but I’m especially excited about the smart mirror concept by Smart'Gic (video) running on OVOS and MagicMirror. It’s the perfect example of being invisibly present: while I’m getting ready, I receive a personalized briefing of my appointments and to-dos via voice and visual cues, or I can simply start my music. It provides information exactly where I already am, in a way that doesn’t feel like 'just another screen.'
+On a practical level, a smart door lock seems like a great addition, but I’m especially excited about the [smart mirror concept by Thalovant](https://www.youtube.com/watch?v=DDkEbAySH0I&list=PLRza19s39f44) (video) running on OVOS and MagicMirror. It’s the perfect example of being invisibly present: while I’m getting ready, I receive a personalized briefing of my appointments and to-dos via voice and visual cues, or I can simply start my music. It provides information exactly where I already am, in a way that doesn’t feel like 'just another screen.'
 
 What drives me, both technically and ideologically, is the local and private setup. I’ve been following the development of OVOS for years, and it’s impressive to see that open-source no longer plays second fiddle to commercial alternatives. It gives me the absolute freedom to make my own choices without compromising my privacy. That is the future that truly excites me.
 
@@ -55,8 +55,8 @@ Vox: "I love a good feature update! From a technical or strategic perspective, w
 
 Flávio: I like to contribute wherever there are low-hanging fruits to be picked. At the moment, I am excited about three topics: a GUI for the age of agents, an AI inference engine for anyone with a computer, scalable and smart intent matching.
 Specifically about the GUI, the idea and effort started with Timon. We felt the legacy GUI client for OpenVoiceOS was doomed both by the complexity to maintain and by committing to a technology stack with too many constraints. Timon started a prototype with Flet and it worked very well, but we reached a point where the kind of interaction we wanted required hacking the framework itself. That is when we decided to simplify the framework so that assets could be fully written in Python but seemingly rendered in a browser as DOM elements with callbacks and events crossing the engine / browser boundary without explicit code conversion. That was the basis for PyHTMX GUI client and now we are trying to make it totally interoperable with agentic flows.
-On the other hand, I am on a very fun mission to make our AI models run on small and limited devices. The result of that effort is loom.cpp, a lean engine targeting local inference and low-end devices.
-In addition, I have been contributing with expanding the language coverage of our models (Kabyle, Frisian), and testing new models for intent matching.
+On the other hand, I am on a very fun mission to make our AI models run on small and limited devices. The result of that effort is [loom.cpp](https://github.com/loom-ai-org/loom.cpp), a lean engine targeting local inference and low-end devices.
+In addition, I have been contributing with expanding the language coverage of our models ([Kabyle](https://huggingface.co/OpenVoiceOS/misterkissi-w2v2-lg-xls-r-1b-kabyle-onnx), [Frisian](https://huggingface.co/Phoonnx/phoonnx_fy-NL_miro_unicode)), and testing new models for intent matching.
 
 Timon:
 Like Flávio mentioned, we've been working on a new voice-first GUI. It might sound like a contradiction, a graphical interface for a voice assistant, but I’m convinced that visual feedback adds immense value when voice and audio remain the primary drivers. Whether it’s a visual cue that the assistant is listening, a weather animation, or an album cover for the track that's playing. It’s not strictly necessary, but it improves the user experience.
