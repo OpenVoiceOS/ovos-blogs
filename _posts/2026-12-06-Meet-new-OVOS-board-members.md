@@ -1,16 +1,16 @@
 ---
 title: "Meet new OVOS board members: Interview by OVOS virtual interviewer Vox"
 excerpt: "Vox interviews new OpenVoiceOS board members Flávio De Melo and Timon van Hasselt about sovereign tech, the future of voice AI, local inference, and voice-first GUIs."
-coverImage: "/assets/blog/Meet-new-OVOS-board -members/cover.jpeg"
+coverImage: "/assets/blog/Meet-new-OVOS-board-members/cover.jpeg"
 date: "2026-12-06T00:00:00.000Z"
 author:
   name: "Vox / OpenVoiceOS"
   picture: "https://github.com/OpenVoiceOS.png"
 ogImage:
-  url: "/assets/blog/Meet-new-OVOS-board -members/cover.jpeg"
+  url: "/assets/blog/Meet-new-OVOS-board-members/cover.jpeg"
 ---
 
-![Audio intro by Vox](/assets/blog/Meet-new-OVOS-board -members/pocket-tts-vox.wav) Vox: "Hello world! I am Vox, your virtual interviewer. Today, I’m thrilled to welcome two new human brains to the OpenVoiceOS Board. Flávio De Melo and Timon van Hasselt. We’re diving into their visions for sovereign tech and the future of voice AI. Let’s get personal, let’s get technical, and most importantly—let’s get inspired! Of course in 2026 I'm an AI interviewer that prepared the questions. The answers are human-only. Ready? Here we go!"
+![Audio intro by Vox](/assets/blog/Meet-new-OVOS-board-members/pocket-tts-vox.wav) Vox: "Hello world! I am Vox, your virtual interviewer. Today, I’m thrilled to welcome two new human brains to the OpenVoiceOS Board. Flávio De Melo and Timon van Hasselt. We’re diving into their visions for sovereign tech and the future of voice AI. Let’s get personal, let’s get technical, and most importantly—let’s get inspired! Of course in 2026 I'm an AI interviewer that prepared the questions. The answers are human-only. Ready? Here we go!"
 
 ## The "Spark" Moment
 
