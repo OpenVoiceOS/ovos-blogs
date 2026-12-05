@@ -1,5 +1,5 @@
 ---
-title: "Meet new OVOS board members: Interview by OVOS virtual interviewer Vox"
+title: "Meet new OVOS board members"
 excerpt: "Vox interviews new OpenVoiceOS board members Flávio De Melo and Timon van Hasselt about sovereign tech, the future of voice AI, local inference, and voice-first GUIs."
 coverImage: "/assets/blog/Meet-new-OVOS-board-members/cover.jpeg"
 date: "2026-12-05T00:00:00.000Z"
