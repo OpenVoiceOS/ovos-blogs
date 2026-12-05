@@ -4,7 +4,7 @@ excerpt: "Vox interviews new OpenVoiceOS board members Flávio De Melo and Timon
 coverImage: "/assets/blog/Meet-new-OVOS-board-members/cover.jpeg"
 date: "2026-12-05T00:00:00.000Z"
 author:
-  name: "Vox / OpenVoiceOS"
+  name: "OpenVoiceOS team, VOX AI interviewer"
   picture: "https://github.com/OpenVoiceOS.png"
 ogImage:
   url: "/assets/blog/Meet-new-OVOS-board-members/cover.jpeg"
