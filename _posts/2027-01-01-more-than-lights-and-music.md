@@ -67,13 +67,13 @@ on the device, with no network.
 
 ![The Space Teacher: the sky tonight, with the Moon drawn in its phase](/assets/blog/more-than-lights/space-tonight.png)
 
-Then it offers the star map: the whole sky over you right now. Hold the
+Then it offers the star map: the whole sky over you at this moment. Hold the
 screen over your head with the top to the north, and it matches the sky.
 
-![The star map: the sky over the device right now](/assets/blog/more-than-lights/space-star-map.png)
+![The star map: the sky over the device at that moment](/assets/blog/more-than-lights/space-star-map.png)
 
 And it can still tell you when the space station flies over, if you turn
-that on. But now that answer sits next to lessons at four levels, from day
+that on. But that answer sits next to lessons at four levels, from day
 and night to black holes and the Big Bang, and small games
 like "How big? How far?": how many Earths fit in the Sun, and how long it
 would take to walk to the Moon.
@@ -168,13 +168,13 @@ how they teach:
 - **Listening.** The teacher asks, and waits for your answer.
 - **Patience.** A wrong answer gets a hint, not just the right answer.
 - **Remembering.** It knows what you have been through, and brings old things
-  back now and then so they stick.
+  back from time to time so they stick.
 
 None of this is special to one teacher. It lives in a shared library,
 [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core): the
 lessons (*I show you, we do one together, you practise*), the levels, the
 learners and the board. A new teacher is mostly content. That is why there
-are more than these five now: languages, code, health, cooking and more.
+are more than these five: languages, code, health, cooking and more.
 You can see them all at [emkay.ai/teachers](https://emkay.ai/teachers).
 
 ## Not only lessons
