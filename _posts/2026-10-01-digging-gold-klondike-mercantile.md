@@ -33,7 +33,7 @@ I wrote about [`ovos-tui-client`](https://github.com/andlo/ovos-tui-client)
 [back in July](/posts/2026-07-24-a-terminal-client-for-testing-ovos):
 a split-pane terminal UI where you type instead of talk, and watch logs,
 the conversation and a plain-English activity feed of what OVOS is
-doing. That's still the heart of it. But the part I use most now is
+doing. That's still the heart of it. But the part I use most is
 testing.
 
 Most OVOS skills ship **golden utterances**: sentences, each with the
@@ -116,7 +116,7 @@ Localize, and present it with honest labels - *Looks Complete*,
 
 That's useful, but it only tells you what a repo *looks* like. The
 obvious next step was to take the TUI idea and point it at the store.
-So every "Looks Complete" skill is now tested, nightly, against each OVOS
+So every "Looks Complete" skill is tested, nightly, against each OVOS
 release channel - **stable**, **testing** (what the OVOS installer
 gives you) and **alpha** - installed with that channel's own constraint
 files from `ovos-releases`:
@@ -146,7 +146,7 @@ floats to the top instead of being buried under abandoned experiments.
 ![A store card: Unit Converter passes on stable, testing and alpha, and wears the Klondike Gold label](/assets/blog/digging-gold-klondike-mercantile/klondike-card.png)
 
 *That's the converter skill from above - the one that broke on alpha
-because of two adjacent slots. Fixed, re-released, and now gold on all
+because of two adjacent slots. Fixed, re-released, and gold on all
 three channels.*
 
 For maintainers there's a shields.io badge per skill and channel for
@@ -170,7 +170,7 @@ writes a report. Any store could accept the same file.
 
 ## So: is there gold in Klondike?
 
-I think so - and more importantly, you can now *see* where it is. Out of
+I think so - and more importantly, you can *see* where it is. Out of
 553 entries, 172 are skills, and around 90 of them get tested on every
 channel every night. When a card says ⛏ Klondike Gold, it means that
 skill installed, loaded, and answered its own sentences on a realistic,
@@ -179,7 +179,7 @@ different promise than "this repo has a nice README."
 
 It also helps the other direction. A skill that fails on stable because
 of someone else's pin, or loses its sentences to a greedy pipeline
-plugin, is now visible - to its author, and to whoever maintains the
+plugin, is visible - to its author, and to whoever maintains the
 thing doing the grabbing. Several of the bugs above were found this way
 and are already fixed.
 
@@ -200,7 +200,7 @@ channel, and let the community fill in the rest from real devices.
   gets.
 
 If you maintain a skill: go look it up on Klondike, see how it does on
-each channel, and grab the badge. If it doesn't route - now you know
+each channel, and grab the badge. If it doesn't route - then you know
 where to start digging.
 
 ## References
