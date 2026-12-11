@@ -1,6 +1,6 @@
 ---
 title: "Emkay's Quest: voice adventures and games for OVOS"
-excerpt: "Old King Mark the First is fading, and the fairy tales of Storyland are getting mixed up. Only Emkay can save them. This post is about the adventure engine behind Emkay's Quest, the game that started it all – Åke's underwater adventure for Mycroft – the other adventures, two arcade games you play by voice, and how you can make your own adventure in Emkay Blocks."
+excerpt: "Old King Mark the First is fading, and the fairy tales of Storyland are getting mixed up. Only Emkay can save them. This post is about the adventure engine behind Emkay's Quest, the game that started it all (Åke's underwater adventure for Mycroft), the other adventures, two arcade games you play by voice, and how you can make your own adventure in Emkay Blocks."
 coverImage: "/assets/blog/emkay-games/cover.png"
 date: "2026-12-25T20:00:00.000Z"
 author:
@@ -25,14 +25,14 @@ under the wrong bridge. Worst of all, the Prince of the Cloud Kingdom wants
 to buy every story and lock it away where only he can hear it.
 
 *"Emkay,"* says the king, his pixel eyes blinking. *"You are young and
-brave and can do a little of everything. Find the three treasures – and
+brave and can do a little of everything. Find the three treasures, and
 keep our stories free."*
 
-![King Mark the First on his throne – the Mark 1's oval face, ring eyes and pixel mouth](/assets/blog/emkay-games/quest-king-mark.png)
+![King Mark the First on his throne: the Mark 1's oval face, ring eyes and pixel mouth](/assets/blog/emkay-games/quest-king-mark.png)
 
 You play young Emkay, and you play it by voice: *look at the king*, *take
 the rope*, *go to the courtyard*, *use the goat on the troll*. It is a big
-game, the size of the old Sierra adventures – not one you finish in an
+game, the size of the old Sierra adventures, not one you finish in an
 evening. Storyland has 44 places in six lands, and more than thirty fairy
 tales: the princess and the pea, Rumpelstiltskin, Mother Holle, Hansel and
 Gretel, Rapunzel's tower, Sleeping Beauty's thorn hedge, Alice's rabbit
@@ -50,10 +50,10 @@ about in OVOS:
 Along the way you get help from the crown prince, **Mark the Second**. He is
 square, with his screen lying on its side, and he never quite worked the
 way he should. So the kingdom calls him *Clumsy Hans*, after Hans Christian
-Andersen's story – and just like in the story, the useless things he gives
+Andersen's story. And just like in the story, the useless things he gives
 you turn out to be exactly what you need.
 
-![Clumsy Hans – Mark the Second – in the castle courtyard with his billy goat](/assets/blog/emkay-games/quest-clumsy-hans.png)
+![Clumsy Hans (Mark the Second) in the castle courtyard with his billy goat](/assets/blog/emkay-games/quest-clumsy-hans.png)
 
 Being kind is worth points: help the little match girl, the grandmother,
 Hansel and Gretel and the genie in the lamp. And the prize at the end is
@@ -70,20 +70,20 @@ stuck.
 
 Emkay's Quest is not where this began. It began at the bottom of the sea.
 
-Back in 2019, Åke Forslund (forslund) – who worked on Mycroft's core for
-years – wrote
+Back in 2019, Åke Forslund (forslund), who worked on Mycroft's core for
+years, wrote
 [Underwater Adventure](https://github.com/forslund/underwater-adventure), a
 small text adventure, and made it a
 [Mycroft skill](https://github.com/forslund/underwater-adventure-skill):
-*"You're trapped inside a sunken ship. You need to get out."* Four verbs –
-*take*, *go*, *use* and *look* – and a wreck full of puzzles. Åke had already
+*"You're trapped inside a sunken ship. You need to get out."* Four verbs
+(*take*, *go*, *use* and *look*) and a wreck full of puzzles. Åke had already
 put Zork on Mycroft with his
 [white-house-adventure](https://github.com/forslund/white-house-adventure),
 and with these he showed that a voice assistant is a wonderful way to play
 an adventure. You don't type. You just say what you want to do.
 
 When I went through the old Mycroft skills to see what Emkay should have, I
-wanted that game back. So I built it again – and this time I built the
+wanted that game back. So I built it again, and this time I built the
 engine first.
 
 ![The sunken ship, rebuilt from Åke's Underwater Adventure](/assets/blog/emkay-games/sunken-ship.png)
@@ -95,7 +95,7 @@ is the engine. It doesn't hold any adventure itself. **An adventure is a
 plugin, and a plugin is data:** rooms and their ways out, things, rules,
 hints, pictures and music, and the words in as many languages as you like.
 [The sunken ship](https://github.com/emkay-voice/ovos-adventure-plugin-sunken-ship)
-was the first: the same wreck and the same puzzles as Åke's game, now as
+was the first: the same wreck and the same puzzles as Åke's game, but as
 data, with a picture of every room and in 14 languages.
 
 What the engine gives every adventure:
@@ -103,7 +103,7 @@ What the engine gives every adventure:
 - **The room is on the screen.** Each room is a picture, and the things in
   it are drawn on top. Take the torch, and it leaves the floor and turns up
   in the strip of things you carry. In a dark room you only see the torch's
-  circle of light. It is one plain SVG – no scripts, no animation – so it
+  circle of light. It is one plain SVG, with no scripts and no animation, so it
   shows on every screen, a Mark II's too. On a phone standing up, the
   picture stands up too.
 - **Music.** The [jam band](https://github.com/emkay-voice/ovos-skill-jamband)
@@ -139,7 +139,7 @@ polite, helpful, and very keen that you stay. Somewhere on board sits a
 little robot with no power. Wake it up, and together you might just reach
 the escape pod. Yes, the little robot is Emkay.
 
-![Emkay, out of power on a workbench – find a battery](/assets/blog/emkay-games/space-emkay.png)
+![Emkay, out of power on a workbench: find a battery](/assets/blog/emkay-games/space-emkay.png)
 
 ![The bridge, with AURA's red lamp lit](/assets/blog/emkay-games/space-aura.png)
 
@@ -169,9 +169,9 @@ made three adventures with it:
 Your first night as the museum's night guard, and at midnight the exhibits
 wake up. The T. rex wants to play, the mummy is coming undone, the Vikings
 are lost and the wax figures are melting. Every exhibit can be calmed with
-one of two things – but a thing you give away is gone, and the wrong thing
+one of two things, but a thing you give away is gone, and the wrong thing
 costs you one of your three chances. Old Bertha, the day guard, talks to
-you on the radio now and then.
+you on the radio from time to time.
 
 ![The Night Watch: the T. rex in the entrance hall](/assets/blog/emkay-games/night-watch.png)
 
@@ -194,8 +194,8 @@ by voice. You are Pixman, in a neon maze full of golden dots, and the
 ghosts are after you. It goes turn by turn: you say *left*, *up* or
 *forward*, Pixman walks until the corridor turns or a ghost comes close, and
 then the ghosts take their steps. Emkay tells you what you need to know:
-*"Misty is 3 steps left."* Eat a golden star, and the ghosts turn blue –
-now you can catch them.
+*"Misty is 3 steps left."* Eat a golden star, and the ghosts turn blue,
+and you can catch them.
 
 ![Pixman: the neon maze and the score panel](/assets/blog/emkay-games/pixman.png)
 
@@ -260,11 +260,11 @@ pip install --pre ovos-skill-pixman ovos-skill-star-patrol
 
 Installing an adventure installs the adventure engine too. Add
 `ovos-skill-jamband` for the music. Then say *play Emkay's Quest*, *play
-Pixman* or *play Star Patrol* – or *what games can I play?*
+Pixman* or *play Star Patrol*, or *what games can I play?*
 
 Everything is in 14 languages. English and Danish are written by hand. The
 rest is machine translated and only loosely read through by me, a Dane, so
 corrections from native speakers are very welcome in the repos.
 
 And if you make an adventure, I would love to play it. Tell me in the OVOS
-chat – and thank you, Åke, for the sunken ship.
+chat. And thank you, Åke, for the sunken ship.
