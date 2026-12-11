@@ -134,45 +134,78 @@ with an automation, and the panel never has to be opened on the network.
 For me that is the real point: one panel, written once, that works on a Pi,
 on a Mark II, in a browser tab and from Home Assistant.
 
-## Where it is going: a small shell, and pages from anywhere
+## A small shell, and pages from anywhere
 
-Today every page is part of the panel's own code. That doesn't scale. The
-person who knows best what a Mark-1 page should show is the person who
-maintains the Mark-1 plugin, not me.
+For a long time every page was part of the panel's own code. That doesn't
+scale. The person who knows best what a Mark-1 page should show is the
+person who maintains the Mark-1 plugin, not me.
 
-So the plan is to make the panel a **small shell**. The shell does the sign
-in, the menu, the languages, the look and the safety checks. Every page,
-also the panel's own, is registered the same way, through an entry point,
-like any other OVOS plugin:
+So the panel has become a **small shell**. The shell does the sign in, the
+menu, the languages, the look and the safety checks. The pages can come from
+the skills and plugins themselves, in two ways.
+
+**A file, the normal way.** A skill or plugin puts a `controlpanel.json` next
+to its `skill.json`. It describes the page: settings, status, lists and
+buttons. The panel draws it, and talks to the skill over the message bus it
+already listens to. It is data, not code. No code from the package runs in
+the panel, and the panel only passes on the messages under the page's own
+prefix.
+
+```json
+{
+  "controlpanel": 1,
+  "id": "jamband",
+  "title": "jamband.title",
+  "group": "music",
+  "bus": "ovos.jamband.",
+  "blocks": [ ... ]
+}
+```
+
+Most skills need even less. A skill with a plain `settingsmeta.json` gets a
+settings form on the Skills page, and `locale/<lang>/controlpanel.json` gives
+that form in the reader's language.
+
+**A panel extension, for what a file cannot say.** A drawing editor or a
+firmware update needs real code. The Mark-1 editors have moved out into
+their own package,
+[ovos-control-panel-mark1](https://github.com/andlo/ovos-control-panel-mark1),
+which registers a Python page through an entry point:
 
 ```toml
 [project.entry-points."opm.control_panel.page"]
-emkay-guardian = "ovos_skill_guardian.panel:PAGE"
+mark1 = "ovos_control_panel_mark1:PAGE"
 ```
 
-Most pages from outside the panel would be **data pages**: only HTML, JS
-and language files, talking to the device over a bus bridge that only
-passes the messages the page lists. That way a skill or a PHAL plugin can
-bring its own page without adding FastAPI or any other dependency. It only
-uses the message bus it already listens to.
+Because a `controlpanel.json` is only data, other user interfaces can draw
+the same file too, for example Home Assistant or a phone app. A skill
+describes its page once, and it can work everywhere.
 
-That opens some nice doors:
+Until a plugin ships a file of its own, the panel brings one for it. The
+system, sensors, wallpaper and app launcher plugins, Piper, the speech
+servers and the media providers all have a page like that. The plan is to
+send each of them back to its own package as a pull request.
 
-- **A plugin brings its own settings page.** Install a sensor plugin, and
-  its page shows up in the menu. Remove it, and the page goes too.
-- **Hardware brings its own pages.** The Mark-1 page can move to the Mark-1
-  plugin. Emkay's hardware setup and Guardian, its network log, can ship as
-  pages in their own packages, instead of as Emkay-only screens.
-- **Distributions get their own look.** The menu, the page order and the
-  branding (name, logo, colours) become settings in `mycroft.conf`, so a
-  distribution can set its own defaults in the system layer.
+It also opened a few doors for distributions, with configuration only:
 
-The contract is written down as a draft in
-[docs/pages.md (#131)](https://github.com/OpenVoiceOS/ovos-control-panel/pull/131),
-and the discussion is in
-[#115](https://github.com/OpenVoiceOS/ovos-control-panel/issues/115).
-Nothing is built yet. If you maintain a skill or a plugin, I would love to
-hear from you there: would you ship a page with your plugin like this?
+- **Their own name and look:** a name, a logo and colours, in `mycroft.conf`.
+- **Their own setup guide:** a distribution that knows its device better can
+  choose its own steps, made from pages it already has.
+- **Their own store:** a list of skills and plugins checked for a kind of
+  device. It shows up as a choice next to the OVOS release and everything on
+  PyPI. The panel comes with none.
+
+Nothing of this is made for one distribution. Emkay is the test: its name,
+logo and colours, its store and its setup steps are all set in its
+`mycroft.conf`, and the panel is the stock one.
+
+Some parts are still open: a page for plugins that bring no file at all,
+wake word and speech-to-text tests, and the bundled pages going home to
+their packages. That is in
+[#171](https://github.com/OpenVoiceOS/ovos-control-panel/issues/171). If you
+maintain a skill or a plugin, the
+[guide](https://github.com/OpenVoiceOS/ovos-control-panel/blob/dev/docs/guide-pages.md)
+shows how to give it a page. Most skills are done after step 1 or 2.
 
 ## Why it matters for OVOS
 
@@ -183,7 +216,7 @@ where to look. The control panel makes that visible:
   their own language and the skills they want, without editing a file.
 - **Easier to help.** "Open the dashboard and tell me what is red" is a
   much better start for a support question than "send me your logs".
-- **Easier to show your work.** When plugins and skills can bring their own
+- **Easier to show your work.** When plugins and skills bring their own
   pages, the work people put into OVOS gets a face that users can see.
 - **The same everywhere.** One panel for every OVOS device, whether it is a
   Pi, a Mark II, a tab in a browser or an entity in Home Assistant.
