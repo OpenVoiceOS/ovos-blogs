@@ -122,9 +122,13 @@ so far:
 - **The calendar and lists.**
   [ovos-PHAL-plugin-calendar](https://github.com/emkay-voice/ovos-PHAL-plugin-calendar)
   answers `ovos.calendar.*` and `ovos.lists.*`, with sources as plugins: the
-  device's own, what ovos-skill-alerts holds, an ICS address, and your own
-  calendar following you between your devices with sync. Home Assistant and
-  CalDAV are planned. The house lends the family
+  device's own, what ovos-skill-alerts holds, an ICS address, your own
+  calendar following you between your devices with sync,
+  [Home Assistant](https://github.com/emkay-voice/ovos-calendar-plugin-homeassistant)'s
+  calendars and to-do lists (and with them Google, Microsoft 365, Todoist,
+  Bring! and more), and
+  [CalDAV](https://github.com/emkay-voice/ovos-calendar-plugin-caldav) servers
+  such as Nextcloud and iCloud. The house lends the family
   calendar and the shopping list. Here a device often has its own too, so
   this offer is borrowed **alongside**: "what's on tomorrow?" gives your own
   appointments and the family's as one answer. A child's device can be
@@ -147,13 +151,15 @@ so far:
   makes the house's personas available to ovos-persona on the device. It is
   off by default, and it is only asked when nothing on the device could
   answer – because here, the text of what you asked does leave the device.
-- **Messages between the devices** come next. Some things are not lent
-  but *sent*: "say dinner is ready in the bedroom". The spec has an
-  *addressed* offer for that, where every device both sends and receives, to
-  a device, a room or all of them.
+- **Messages between the devices.** Some things are not lent but *sent*:
+  "say dinner is ready in the bedroom". For that, peers has an *addressed*
+  offer, where every device both sends and receives, and the request says
+  who it is for: a device, a room or all of them.
   [ovos-skill-intercom](https://github.com/emkay-voice/ovos-skill-intercom)
-  already delivers spoken messages on the LAN with its own discovery, and is
-  meant to move onto it.
+  uses it: "send a message to the bedroom", "say it in the kitchen", "say it
+  on all devices". The house decides who may send to whom. And the intercom
+  keeps its one rule: it speaks messages, it never runs commands. Only the
+  text of the message crosses, never `speak` and never an utterance.
 
 The rule I keep coming back to: **the house lends what belongs to the
 household, and the thinking stays on each device.** A device borrows a tool it
