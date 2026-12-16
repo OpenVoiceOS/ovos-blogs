@@ -2,7 +2,7 @@
 title: "Emkay's Quest: voice adventures and games for OVOS"
 excerpt: "Old King Mark the First is fading, and the fairy tales of Storyland are getting mixed up. Only Emkay can save them. This post is about the adventure engine behind Emkay's Quest, the game that started it all (Åke's underwater adventure for Mycroft), the other adventures, two arcade games you play by voice, and how you can make your own adventure in Emkay Blocks."
 coverImage: "/assets/blog/emkay-games/cover.png"
-date: "2026-12-25T20:00:00.000Z"
+date: "2025-12-25T20:00:00.000Z"
 author:
   name: "andlo"
   picture: "https://github.com/andlo.png"
