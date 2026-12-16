@@ -24,7 +24,7 @@ First, to minimize how much code duplication would be required, I wanted to crea
 
 OpenVoiceOS has supported the Mark 1 for a number of years. Its skills and core logic emit the code required to drive the Mark 1 (assuming you're running the correct plugin). This made it trivial to point it at the virtual Arduino.
 
-Finally, there was the virtual Mark 1 itself. I've always been more backend-oriented, so for me AI has been a joy - UIs are within my reach! Claude got to work creating more than a basic representation of the Mark 1 LED arrays; it even emulated the acrylic over the front of the mouth that muted the LEDs. Later, community member Timon van Hasselt (timonvanhasselt) pointed me to work Gaëtan Trellu (goldyfruit) had done to make a basic version of the Mark 1 in the browser. I adopted that design and enhanced it with the full featureset of the emulator.
+Finally, there was the virtual Mark 1 itself. I've always been more backend-oriented, so for me AI has been a joy - UIs are within my reach! Claude got to work creating more than a basic representation of the Mark 1 LED arrays; it even emulated the acrylic over the front of the mouth that muted the LEDs. Later, community member Timon van Hasselt (timonvanhasselt) pointed me to work Gaëtan Trellu (goldyfruit) had done to make a [basic version of the Mark 1 in the browser](https://start.openvoiceos.org). I adopted that design and enhanced it with the full featureset of the emulator.
 
 ![The virtual Mark 1 faceplate: two rings of blue LED eyes and a dot-matrix mouth in an open, mid-word shape](/assets/blog/visage-gui/virtual-mark1.png)
 *The virtual Mark 1, with the mouth on its "wide open" viseme.*
