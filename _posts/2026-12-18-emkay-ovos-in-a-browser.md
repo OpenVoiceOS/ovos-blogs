@@ -14,8 +14,8 @@ ogImage:
 ---
 
 *This is the first of three posts about Emkay. This one is about where the
-idea came from and what Emkay is. [Part 2](/posts/2026-11-27-emkay-and-beyond)
-is about what grew around it, and [part 3](/posts/2026-12-04-emkay-dev) is
+idea came from and what Emkay is. [Part 2](https://blog.openvoiceos.org/posts/2026-12-20-emkay-and-beyond)
+is about what grew around it, and [part 3](https://blog.openvoiceos.org/posts/2026-12-23-emkay-dev) is
 about Emkay Dev. That part should make it easy for others, also people who
 are not nerds, to make skills and understand what goes on inside OVOS.*
 
