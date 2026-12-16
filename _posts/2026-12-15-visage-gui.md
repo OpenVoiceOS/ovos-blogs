@@ -7,7 +7,7 @@ author:
   name: "Mike Gray"
   picture: "https://github.com/mikejgray.png"
 ogImage:
-  url: "/assets/blog/visage-gui/cover.png"
+  url: "/assets/blog/visage-gui/cover-2.jpg"
 ---
 
 In the early days of Mycroft AI's offerings, there was the Mark 1. It was a cute little proof of concept device that had LED eyes that blinked, a mouth that changed based on what it was doing, and not much else. They decided to capitalize on the runaway success of the Mark 1 with a Kickstarter for the Mark 2, the last device they released before they shut their doors.
