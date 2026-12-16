@@ -1,7 +1,7 @@
 ---
 title: "loom.cpp: AI on a $20 computer"
 excerpt: "Speech, audio and language models on everything from a GPU to a Raspberry Pi Zero. loom.cpp is a small inference engine built on ggml, where every model is one GGUF file that carries its own compute graphs and the script that drives them."
-coverImage: "/assets/blog/loom-cpp/thumbnail.png"
+coverImage: "/assets/blog/loom-cpp/cover-2.jpeg"
 date: "2026-11-23T17:09:34.000Z"
 author:
   name: Flávio Eler De Melo
