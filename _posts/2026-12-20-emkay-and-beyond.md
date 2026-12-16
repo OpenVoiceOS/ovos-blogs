@@ -13,8 +13,8 @@ ogImage:
   url: "/assets/blog/emkay-and-beyond/cover.png"
 ---
 
-*This is part 2 of 3. [Part 1](/posts/2026-11-20-emkay-ovos-in-a-browser)
-is about why Emkay runs OVOS in a browser. [Part 3](/posts/2026-12-04-emkay-dev)
+*This is part 2 of 3. [Part 1](/posts/2026-12-18-emkay-ovos-in-a-browser)
+is about why Emkay runs OVOS in a browser. [Part 3](/posts/2026-12-23-emkay-dev)
 is about Emkay Dev.*
 
 Once Emkay worked on my phone, the next question came fast. What about the
