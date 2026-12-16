@@ -2,7 +2,7 @@
 title: "Emkay, part 1: From one big repo to OVOS in a browser tab"
 excerpt: "Mycroft felt like one big repo and a skills folder. OpenVoiceOS is hundreds of small, sharp parts. Emkay puts the whole stack in a web page, so the hardware is the same everywhere and you can get going in a minute."
 coverImage: "/assets/blog/emkay-ovos-in-a-browser/cover.png"
-date: "2026-12-18T20:00:00.000Z"
+date: "2025-12-18T20:00:00.000Z"
 author:
   name: "andlo"
   picture: "https://github.com/andlo.png"
