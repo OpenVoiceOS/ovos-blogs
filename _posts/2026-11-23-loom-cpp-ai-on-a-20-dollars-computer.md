@@ -7,7 +7,7 @@ author:
   name: Flávio Eler De Melo
   picture: "https://avatars.githubusercontent.com/u/28808345"
 ogImage:
-  url: "/assets/blog/loom-cpp/thumbnail.png"
+  url: "/assets/blog/loom-cpp/cover-2.jpeg"
 ---
 
 *As published on Hugging Face: [https://huggingface.co/blog/fdemelo/loom-cpp-ai-on-a-20-dollars-computer](https://huggingface.co/blog/fdemelo/loom-cpp-ai-on-a-20-dollars-computer)*
