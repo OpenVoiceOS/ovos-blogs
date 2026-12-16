@@ -2,7 +2,7 @@
 title: "A fresh look at an old face: OVOS Visage"
 excerpt: "OpenVoiceOS has a new spec-compatible GUI called Visage: an animated face, lip-synced speech, and a full set of skill pages, inspired by the original Mycroft Mark 2 concept."
 coverImage: "/assets/blog/visage-gui/cover.png"
-date: "2026-11-19T00:00:00.000Z"
+date: "2026-12-15T00:00:00.000Z"
 author:
   name: "Mike Gray"
   picture: "https://github.com/mikejgray.png"
