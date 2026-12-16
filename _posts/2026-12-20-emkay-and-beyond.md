@@ -2,7 +2,7 @@
 title: "Emkay, part 2: Emkay and beyond"
 excerpt: "One Emkay in a browser became a small ecosystem: Emkay Home with HiveMind, Home Assistant, a skill store where every skill is tested on a running Emkay, and fixes and new parts that went back to OpenVoiceOS."
 coverImage: "/assets/blog/emkay-and-beyond/cover.png"
-date: "2026-12-20T20:00:00.000Z"
+date: "2025-12-20T20:00:00.000Z"
 author:
   name: "andlo"
   picture: "https://github.com/andlo.png"
