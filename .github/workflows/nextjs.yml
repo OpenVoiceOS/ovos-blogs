@@ -12,6 +12,11 @@ on:
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
+  # Rebuild twice a day (00:00 and 12:00 UTC) so scheduled posts go live on their date
+  # shortcut: a post goes live up to 12h after its date; switch to hourly if that matters
+  schedule:
+    - cron: "0 */12 * * *"
+
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
   contents: read
