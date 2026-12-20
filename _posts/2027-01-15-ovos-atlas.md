@@ -59,7 +59,7 @@ The front page of the atlas is a map. Each repo is a point. Two points have a li
 
 You can drag it, zoom it, and click a repo to see who it talks to. You can filter by owner, or show only what a release channel installs.
 
-There is also a second view. JarbasAI saw the map in our Matrix room and said it would be cool to do the same for dependencies. So now there is a switch. In the dependency view, a line means "is built on". The hubs show up at once: ovos-plugin-manager, ovos-utils, ovos-workshop and ovos-bus-client.
+There is also a second view. JarbasAI saw the map in our Matrix room and said it would be cool to do the same for dependencies. So there is a switch. In the dependency view, a line means "is built on". The hubs show up at once: ovos-plugin-manager, ovos-utils, ovos-workshop and ovos-bus-client.
 
 ![The dependency view: what is built on what](/assets/blog/ovos-atlas/deps.png)
 
@@ -109,7 +109,7 @@ The atlas also finds the places where things don't agree:
 - a message that is described, but that no code sends any more
 - locale files that break the OVOS intent spec
 
-That last check comes from [ovos-spec-tools](https://github.com/OpenVoiceOS/ovos-spec-tools), which JarbasAI pointed me to. It also taught the atlas that `speak` and `ovos.utterance.speak` are one message with two names. ovos-bus-client bridges the old name to the new one while it runs. The atlas now shows them as one message, and it shows which repos still use the old names.
+That last check comes from [ovos-spec-tools](https://github.com/OpenVoiceOS/ovos-spec-tools), which JarbasAI pointed me to. It also taught the atlas that `speak` and `ovos.utterance.speak` are one message with two names. ovos-bus-client bridges the old name to the new one while it runs. The atlas shows them as one message, and it shows which repos still use the old names.
 
 The page called [The ecosystem](https://emkay.ai/atlas/ecosystem.html) looks at everything at once. It shows which skills share sentences, what each channel installs and holds back, and how far each OVOS specification has come in the move to the new names.
 
@@ -135,7 +135,7 @@ You find the markdown for your own repo at the bottom of its page.
 
 ## Klondike and the atlas, together
 
-The two tools now share what they know. Each card in Klondike shows a line from the atlas. And the page of each skill in Klondike has a section called "In OVOS Atlas" with its health, its channels and its shared sentences.
+The two tools share what they know. Each card in Klondike shows a line from the atlas. And the page of each skill in Klondike has a section called "In OVOS Atlas" with its health, its channels and its shared sentences.
 
 ![The weather skill in Klondike, with what the atlas read from its code](/assets/blog/ovos-atlas/klondike-atlas.png)
 
