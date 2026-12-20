@@ -215,3 +215,5 @@ None of this is official OVOS documentation. That is the [OVOS technical manual]
 Is your repo missing, or does the atlas say something wrong about it? The page [Getting your repo in](https://emkay.ai/atlas/03-getting-your-repo-in.html) tells you how to fix that. Ideas and questions are very welcome in [Emkay Dev](https://github.com/orgs/emkay-voice/discussions/categories/emkay-dev) or in the OVOS Matrix rooms.
 
 I hope you will feel a little less lost. I do.
+
+*I wrote this post together with Claude (Anthropic), my co-author. Claude also helped me build the atlas, the new parts of Klondike and ovos-prospector. The ideas and the decisions are mine, and so are the mistakes.*
